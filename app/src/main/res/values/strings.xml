@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">График</string>
+    <string name="channel_name">notification_chanel_name=kz.bot.timer</string>
+    <string name="channel_description">description_notification_chanel</string>
+</resources>
